@@ -1,0 +1,72 @@
+Which blood group is known as the universal donor?
+A) A
+B) B
+C) AB
+D) O
+D
+What is the chemical symbol of Sodium?
+A) So
+B) Sd
+C) Na
+D) Sn
+C
+Which vitamin is produced when skin is exposed to sunlight?
+A) Vitamin A
+B) Vitamin B
+C) Vitamin C
+D) Vitamin D
+D
+Which planet has the most moons?
+A) Earth
+B) Mars
+C) Jupiter
+D) Venus
+C
+Who is known as the father of computers?
+A) Alan Turing
+B) Charles Babbage
+C) Bill Gates
+D) Steve Jobs
+B
+In which year was the first Cricket World Cup held?
+A) 1969
+B) 1971
+C) 1975
+D) 1980
+C
+Which country hosted the 2016 Summer Olympics?
+A) China
+B) UK
+C) Brazil
+D) Japan
+C
+Which data structure works on FIFO principle?
+A) Stack
+B) Queue
+C) Array
+D) Tree
+B
+Which language is mainly used for system programming?
+A) Python
+B) Java
+C) C
+D) HTML
+C
+What does HTTP stand for?
+A) Hyper Text Transfer Protocol
+B) High Transfer Text Program
+C) Hyperlink Text Transmission Process
+D) Home Tool Transfer Protocol
+A
+Which memory is non-volatile?
+A) RAM
+B) Cache
+C) Register
+D) ROM
+D
+Which key is used to permanently delete a file?
+A) Delete
+B) Backspace
+C) Shift + Delete
+D) Ctrl + Delete
+C
